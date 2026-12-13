@@ -4,9 +4,6 @@
 
 # Yomari
 
-### Coming Soon
-
-Yomari is currently in development.  
-More information will be available soon.
+> ⚠️ **Disclaimer:** This tool is intended for private use only. It is not affiliated with, maintained, authorized, sponsored, or officially associated with Crunchyroll, HIDIVE, Animation Digital Network (ADN), or any of their respective subsidiaries or affiliates. Use of this application may violate the respective streaming services' Terms of Service and could be illegal in your country. You are solely responsible for your use of Yomari. A valid subscription to the respective streaming service is required to access its premium content.
 
 </div>
